@@ -1,4 +1,4 @@
-# 🍋 Lemonade TurboTypers Wiki Sidebar 🍋
+# 🍋 Lemonade TurboTypers Wiki🍋
 
 ---
 
